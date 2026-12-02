@@ -8,7 +8,7 @@
     "title": "Missing field ‘mainEntity’ in FAQ schema",
     "summary": "Started by: webrightnow",
     "published_at": null,
-    "discovered_at": "2026-12-01T06:52:34.004934+00:00",
+    "discovered_at": "2026-12-02T05:47:05.391706+00:00",
     "stage": "hot",
     "score": 13,
     "score_breakdown": {
@@ -72,7 +72,7 @@
     "title": "Organization Schema: Questions about PostalAddress and ContactPoint implementati",
     "summary": "Started by: blacckmamba",
     "published_at": null,
-    "discovered_at": "2026-12-01T06:52:34.003093+00:00",
+    "discovered_at": "2026-12-02T05:47:05.388743+00:00",
     "stage": "watch",
     "score": 7,
     "score_breakdown": {
@@ -130,7 +130,7 @@
     "title": "Since start of june: many ” Missing field ‘thumbnailUrl’ “.",
     "summary": "Started by: jonkeren1",
     "published_at": null,
-    "discovered_at": "2026-12-01T06:52:34.003463+00:00",
+    "discovered_at": "2026-12-02T05:47:05.389296+00:00",
     "stage": "watch",
     "score": 7,
     "score_breakdown": {
@@ -188,7 +188,7 @@
     "title": "How can I pull ld+json from one post to another?",
     "summary": "1 2 Started by: Roma",
     "published_at": null,
-    "discovered_at": "2026-12-01T06:52:34.004742+00:00",
+    "discovered_at": "2026-12-02T05:47:05.391385+00:00",
     "stage": "watch",
     "score": 6,
     "score_breakdown": {
@@ -238,7 +238,7 @@
     "title": "Not able to preview the structured data",
     "summary": "",
     "published_at": null,
-    "discovered_at": "2026-12-01T06:52:34.369657+00:00",
+    "discovered_at": "2026-12-02T05:47:05.911403+00:00",
     "stage": "watch",
     "score": 6,
     "score_breakdown": {
@@ -288,7 +288,7 @@
     "title": "articleBody cannot be modified for TechArticle schema type",
     "summary": "Started by: Max",
     "published_at": null,
-    "discovered_at": "2026-12-01T06:52:34.001914+00:00",
+    "discovered_at": "2026-12-02T05:47:05.386993+00:00",
     "stage": "watch",
     "score": 5,
     "score_breakdown": {
