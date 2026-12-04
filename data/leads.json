@@ -1,69 +1,5 @@
 [
   {
-    "item_id": "7cad77e02dd47c6d",
-    "source": "WordPress Support - Schema & Structured Data for WP & AMP",
-    "source_id": "wordpress-schema-support",
-    "source_type": "forum",
-    "source_url": "https://wordpress.org/support/topic/missing-field-mainentity-in-faq-schema",
-    "title": "Missing field ‘mainEntity’ in FAQ schema",
-    "summary": "Started by: webrightnow",
-    "published_at": null,
-    "discovered_at": "2026-12-04T08:56:17.727263+00:00",
-    "stage": "hot",
-    "score": 13,
-    "score_breakdown": {
-      "matches": {
-        "schema_types": [
-          "faq schema"
-        ],
-        "schema_errors": [
-          "missing field",
-          "mainentity"
-        ],
-        "implementation_intent": [
-          "missing"
-        ]
-      },
-      "group_points": {
-        "schema_types": 3,
-        "schema_errors": 6,
-        "implementation_intent": 2
-      },
-      "freshness": 0,
-      "negative_hits": [],
-      "source_boost": 2,
-      "gated": false,
-      "gate_reason": null
-    },
-    "platforms": [],
-    "issue_types": [
-      "missing_schema",
-      "faq_schema"
-    ],
-    "intent_flags": [
-      "missing"
-    ],
-    "business_name": null,
-    "business_url": null,
-    "audit": null,
-    "offer_key": "direct_service",
-    "offer_fit": "Done-for-you / service",
-    "action_hint": "Treat this as a direct service lead first.",
-    "sales_route": "email_contact",
-    "cta_label": "Email for direct help",
-    "cta_destination": "mailto:schemaagent@gmail.com",
-    "contact_email": "schemaagent@gmail.com",
-    "reply_subject": "Best fit for: Missing field ‘mainEntity’ in FAQ schema",
-    "reply_draft": "Here’s the fastest route I’d take.\n\nThis looks more hands-on than a template-only fix. If you want direct help with missing_schema, faq_schema, email schemaagent@gmail.com.\n\nTreat this as a direct service lead first.\n\nBest next step: email schemaagent@gmail.com with the page URL and the exact issue.",
-    "follow_up_draft": "Just following up in case you still want hands-on schema help for your setup. You can reach me at schemaagent@gmail.com.",
-    "tags": [
-      "wordpress",
-      "schema",
-      "support",
-      "schema-centric"
-    ]
-  },
-  {
     "item_id": "b0bd5293d564b9b5",
     "source": "WordPress Support - Schema & Structured Data for WP & AMP",
     "source_id": "wordpress-schema-support",
@@ -72,7 +8,7 @@
     "title": "Organization Schema: Questions about PostalAddress and ContactPoint implementati",
     "summary": "Started by: blacckmamba",
     "published_at": null,
-    "discovered_at": "2026-12-04T08:56:17.725750+00:00",
+    "discovered_at": "2026-12-04T23:14:49.620819+00:00",
     "stage": "watch",
     "score": 7,
     "score_breakdown": {
@@ -130,7 +66,7 @@
     "title": "Since start of june: many ” Missing field ‘thumbnailUrl’ “.",
     "summary": "Started by: jonkeren1",
     "published_at": null,
-    "discovered_at": "2026-12-04T08:56:17.726039+00:00",
+    "discovered_at": "2026-12-04T23:14:49.621153+00:00",
     "stage": "watch",
     "score": 7,
     "score_breakdown": {
@@ -188,7 +124,7 @@
     "title": "How can I pull ld+json from one post to another?",
     "summary": "1 2 Started by: Roma",
     "published_at": null,
-    "discovered_at": "2026-12-04T08:56:17.727095+00:00",
+    "discovered_at": "2026-12-04T23:14:49.622411+00:00",
     "stage": "watch",
     "score": 6,
     "score_breakdown": {
@@ -238,7 +174,7 @@
     "title": "Not able to preview the structured data",
     "summary": "",
     "published_at": null,
-    "discovered_at": "2026-12-04T08:56:18.638211+00:00",
+    "discovered_at": "2026-12-04T23:14:50.551092+00:00",
     "stage": "watch",
     "score": 6,
     "score_breakdown": {
@@ -288,7 +224,7 @@
     "title": "articleBody cannot be modified for TechArticle schema type",
     "summary": "Started by: Max",
     "published_at": null,
-    "discovered_at": "2026-12-04T08:56:17.724857+00:00",
+    "discovered_at": "2026-12-04T23:14:49.619756+00:00",
     "stage": "watch",
     "score": 5,
     "score_breakdown": {
