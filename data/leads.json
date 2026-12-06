@@ -8,7 +8,7 @@
     "title": "Organization Schema: Questions about PostalAddress and ContactPoint implementati",
     "summary": "Started by: blacckmamba",
     "published_at": null,
-    "discovered_at": "2026-12-05T17:13:40.722223+00:00",
+    "discovered_at": "2026-12-06T07:33:01.521188+00:00",
     "stage": "watch",
     "score": 7,
     "score_breakdown": {
@@ -66,7 +66,7 @@
     "title": "Since start of june: many ” Missing field ‘thumbnailUrl’ “.",
     "summary": "Started by: jonkeren1",
     "published_at": null,
-    "discovered_at": "2026-12-05T17:13:40.722534+00:00",
+    "discovered_at": "2026-12-06T07:33:01.521768+00:00",
     "stage": "watch",
     "score": 7,
     "score_breakdown": {
@@ -124,7 +124,7 @@
     "title": "How can I pull ld+json from one post to another?",
     "summary": "1 2 Started by: Roma",
     "published_at": null,
-    "discovered_at": "2026-12-05T17:13:40.723866+00:00",
+    "discovered_at": "2026-12-06T07:33:01.523819+00:00",
     "stage": "watch",
     "score": 6,
     "score_breakdown": {
@@ -174,7 +174,7 @@
     "title": "Not able to preview the structured data",
     "summary": "",
     "published_at": null,
-    "discovered_at": "2026-12-05T17:13:41.418123+00:00",
+    "discovered_at": "2026-12-06T07:33:01.800837+00:00",
     "stage": "watch",
     "score": 6,
     "score_breakdown": {
@@ -224,7 +224,7 @@
     "title": "articleBody cannot be modified for TechArticle schema type",
     "summary": "Started by: Max",
     "published_at": null,
-    "discovered_at": "2026-12-05T17:13:40.721231+00:00",
+    "discovered_at": "2026-12-06T07:33:01.519421+00:00",
     "stage": "watch",
     "score": 5,
     "score_breakdown": {
