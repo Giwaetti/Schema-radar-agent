@@ -8,7 +8,7 @@
     "title": "Organization Schema: Questions about PostalAddress and ContactPoint implementati",
     "summary": "Started by: blacckmamba",
     "published_at": null,
-    "discovered_at": "2026-12-07T21:53:54.567306+00:00",
+    "discovered_at": "2026-12-08T10:55:53.981600+00:00",
     "stage": "watch",
     "score": 7,
     "score_breakdown": {
@@ -66,7 +66,7 @@
     "title": "Since start of june: many ” Missing field ‘thumbnailUrl’ “.",
     "summary": "Started by: jonkeren1",
     "published_at": null,
-    "discovered_at": "2026-12-07T21:53:54.567771+00:00",
+    "discovered_at": "2026-12-08T10:55:53.982168+00:00",
     "stage": "watch",
     "score": 7,
     "score_breakdown": {
@@ -124,7 +124,7 @@
     "title": "How can I pull ld+json from one post to another?",
     "summary": "1 2 Started by: Roma",
     "published_at": null,
-    "discovered_at": "2026-12-07T21:53:54.569469+00:00",
+    "discovered_at": "2026-12-08T10:55:53.984208+00:00",
     "stage": "watch",
     "score": 6,
     "score_breakdown": {
@@ -166,15 +166,15 @@
     ]
   },
   {
-    "item_id": "14b111b851cc8fe5",
+    "item_id": "a9deaf1bb1789659",
     "source": "Google Search Central Community - Structured Data",
     "source_id": "google-search-central-structured-data",
     "source_type": "forum",
     "source_url": "https://support.google.com/webmasters/thread/237836804/not-able-to-preview-the-structured-data?hl=en",
-    "title": "Not able to preview the structured data",
+    "title": "Not able to preview the structured data Not able to preview the structured data Not able to preview the structured data",
     "summary": "",
     "published_at": null,
-    "discovered_at": "2026-12-07T21:53:55.234157+00:00",
+    "discovered_at": "2026-12-08T10:55:54.757489+00:00",
     "stage": "watch",
     "score": 6,
     "score_breakdown": {
@@ -205,7 +205,7 @@
     "cta_label": "Get the AI Visibility Kit",
     "cta_destination": "https://schemaagent.gumroad.com/l/rfces",
     "contact_email": "schemaagent@gmail.com",
-    "reply_subject": "Best fit for: Not able to preview the structured data",
+    "reply_subject": "Best fit for: Not able to preview the structured data Not able to preview ",
     "reply_draft": "You can solve this without overcomplicating the build.\n\nIt looks like the fastest fix here is a simple schema implementation path for your site. If you want a no-code shortcut for structured data visibility, the AI Visibility Kit is the best fit.\n\nLead with a lightweight, lower-friction offer.\n\nBest next step: https://schemaagent.gumroad.com/l/rfces",
     "follow_up_draft": "Following up in case you still want the quickest route to get this live for your setup. Best fit: https://schemaagent.gumroad.com/l/rfces",
     "tags": [
@@ -224,7 +224,7 @@
     "title": "articleBody cannot be modified for TechArticle schema type",
     "summary": "Started by: Max",
     "published_at": null,
-    "discovered_at": "2026-12-07T21:53:54.565824+00:00",
+    "discovered_at": "2026-12-08T10:55:53.979852+00:00",
     "stage": "watch",
     "score": 5,
     "score_breakdown": {
