@@ -8,7 +8,7 @@
     "title": "Organization Schema: Questions about PostalAddress and ContactPoint implementati",
     "summary": "Started by: blacckmamba",
     "published_at": null,
-    "discovered_at": "2026-12-09T01:51:06.362636+00:00",
+    "discovered_at": "2026-12-09T23:26:58.285226+00:00",
     "stage": "watch",
     "score": 7,
     "score_breakdown": {
@@ -66,7 +66,7 @@
     "title": "Since start of june: many ” Missing field ‘thumbnailUrl’ “.",
     "summary": "Started by: jonkeren1",
     "published_at": null,
-    "discovered_at": "2026-12-09T01:51:06.362966+00:00",
+    "discovered_at": "2026-12-09T23:26:58.285495+00:00",
     "stage": "watch",
     "score": 7,
     "score_breakdown": {
@@ -124,7 +124,7 @@
     "title": "How can I pull ld+json from one post to another?",
     "summary": "1 2 Started by: Roma",
     "published_at": null,
-    "discovered_at": "2026-12-09T01:51:06.364191+00:00",
+    "discovered_at": "2026-12-09T23:26:58.286461+00:00",
     "stage": "watch",
     "score": 6,
     "score_breakdown": {
@@ -174,7 +174,7 @@
     "title": "Not able to preview the structured data Not able to preview the structured data Not able to preview the structured data",
     "summary": "",
     "published_at": null,
-    "discovered_at": "2026-12-09T01:51:06.760958+00:00",
+    "discovered_at": "2026-12-09T23:26:59.466170+00:00",
     "stage": "watch",
     "score": 6,
     "score_breakdown": {
@@ -224,7 +224,7 @@
     "title": "articleBody cannot be modified for TechArticle schema type",
     "summary": "Started by: Max",
     "published_at": null,
-    "discovered_at": "2026-12-09T01:51:06.361643+00:00",
+    "discovered_at": "2026-12-09T23:26:58.284392+00:00",
     "stage": "watch",
     "score": 5,
     "score_breakdown": {
