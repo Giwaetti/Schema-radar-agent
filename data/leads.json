@@ -8,7 +8,7 @@
     "title": "Organization Schema: Questions about PostalAddress and ContactPoint implementati",
     "summary": "Started by: blacckmamba",
     "published_at": null,
-    "discovered_at": "2026-12-25T05:59:46.703828+00:00",
+    "discovered_at": "2026-12-25T15:43:45.951302+00:00",
     "stage": "watch",
     "score": 7,
     "score_breakdown": {
@@ -66,7 +66,7 @@
     "title": "Since start of june: many ” Missing field ‘thumbnailUrl’ “.",
     "summary": "Started by: jonkeren1",
     "published_at": null,
-    "discovered_at": "2026-12-25T05:59:46.704095+00:00",
+    "discovered_at": "2026-12-25T15:43:45.951629+00:00",
     "stage": "watch",
     "score": 7,
     "score_breakdown": {
@@ -124,7 +124,7 @@
     "title": "Not able to preview the structured data Not able to preview the structured data Not able to preview the structured data",
     "summary": "",
     "published_at": null,
-    "discovered_at": "2026-12-25T05:59:47.526743+00:00",
+    "discovered_at": "2026-12-25T15:43:46.760312+00:00",
     "stage": "watch",
     "score": 6,
     "score_breakdown": {
@@ -174,7 +174,7 @@
     "title": "articleBody cannot be modified for TechArticle schema type",
     "summary": "Started by: Max",
     "published_at": null,
-    "discovered_at": "2026-12-25T05:59:46.703002+00:00",
+    "discovered_at": "2026-12-25T15:43:45.949670+00:00",
     "stage": "watch",
     "score": 5,
     "score_breakdown": {
